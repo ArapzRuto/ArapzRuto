@@ -34,8 +34,8 @@
 
 ## 📫 Connect With Me
 
-* 💼 **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin) *(Update with your actual username)*
-* 📧 **Email:** [robertzruto@gmail.com](mailto:robertzruto@gmail.com) *(Fixed to standard email format)*
+* 💼 **LinkedIn:** [linkedin.com/in/your-linkedin](www.linkedin.com/in/ruto-robert-996385424) *(Update with your actual username)*
+* 📧 **Email:** [robertzruto@gmail.com](mailto:robertzruto@gmail.com) *(Fixed to rmat)*
 * 📞 **Phone:** +254 722 582 524
 
 ---
