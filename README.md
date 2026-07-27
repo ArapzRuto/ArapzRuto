@@ -34,9 +34,9 @@
 
 ## 📫 Connect With Me
 
-* 💼 **LinkedIn:** [linkedin.com/in/your-linkedin](www.linkedin.com/in/ruto-robert-996385424) 
-* 📧 **Email:** [robertzruto@gmail.com](mailto:robertzruto@gmail.com) 
-* 📞 **Phone:** +254 722 582 524
+- 💼 **LinkedIn:** [Robert Kipkirui Ruto](https://www.linkedin.com/in/ruto-robert-996385424)
+- 📧 **Email:** [robertzruto@gmail.com](mailto:robertzruto@gmail.com)
+- 📞 **Phone:** +254 722 582 524
 
 ---
 🚀 *Always learning. Always improving.*
