@@ -38,7 +38,7 @@ I enjoy working with data to understand business problems, identify meaningful p
 
 Here are some of my practical data analytics projects:
 
-| Project | Tools | Description |
+| Portfolio Projects | Tools | Description |
 |---|---|---|
 | [Data Science & Analytics Portfolio](https://github.com/ArapzRuto/Data-Science-and-Analytics-Portfolio) | Multiple Tools | Collection of data analytics and data science projects. |
 
