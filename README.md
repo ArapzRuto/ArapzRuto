@@ -40,9 +40,6 @@ Here are some of my practical data analytics projects:
 
 | Project | Tools | Description |
 |---|---|---|
-| [Hospital Pharmacy Performance](https://github.com/ArapzRuto/Hospital-Pharmacy-Performance-) | Power BI, Excel | Healthcare performance analysis and interactive dashboard. |
-| [Jumia Product Performance Dashboard](https://github.com/ArapzRuto/Jumia-Product-Performance-Dashboard) | Excel | E-commerce product analysis and interactive reporting. |
-| [Retail Sales Analysis](https://github.com/ArapzRuto/Retail-Sales-Analysis-SQL-Project) | PostgreSQL, SQL | Retail data analysis using SQL queries. |
 | [Data Science & Analytics Portfolio](https://github.com/ArapzRuto/Data-Science-and-Analytics-Portfolio) | Multiple Tools | Collection of data analytics and data science projects. |
 
 ---
