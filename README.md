@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Robert Ruto
 
-### Aspiring Data Analyst | Aspiring Data Scientist | Statistics Graduate
+### Data Analyst | Data Science Enthusiast | Statistics Graduate
 
 📍 **Kenya** | 📊 *Turning data into insights that support better decisions.*
 
